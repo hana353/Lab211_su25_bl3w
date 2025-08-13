@@ -15,6 +15,13 @@ import java.util.ArrayList;
  */
 public class SetMenus extends ArrayList<SetMenu> implements Workable<SetMenu>{
 
+    private String pathFile;
+    private boolean saved;
+
+    public SetMenus(String pathFile) {
+        this.pathFile = pathFile;
+    }
+    
     @Override
     public void addNew(SetMenu t) {
     }

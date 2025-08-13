@@ -15,6 +15,13 @@ import java.util.ArrayList;
  */
 public class Orders extends ArrayList<Order> implements Workable<Order>{
 
+    private String pathFile;
+    private boolean saved;
+
+    public Orders(String pathFile) {
+        this.pathFile = pathFile;
+    }
+    
     @Override
     public void addNew(Order t) {
     }
